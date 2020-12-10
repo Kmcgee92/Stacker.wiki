@@ -1,20 +1,20 @@
-Stackerr
+Stacker
 *By Kasey McGee - [Visit Stackerr](https://boiling-hollows-stacker.herokuapp.com/)*
 
 **Table of Contents**
-* [Stackerr at a Glance](#stackerr-at-a-glance)
+* [Stacker at a Glance](#stackerr-at-a-glance)
 * [Application Architecture & Technologies Used](#application-architecture) 
 * [Frontend Overview](#frontend-overview)
 * [Backend Overview](#backend-overview)
 
 
-## Stackerr at a glance
+## Stacker at a glance
 This app is at the core founded off of the [Unsplash](https://unsplash.com/developers) Public API.
 Stackerr is a fullstack app that lets the user explore photos and see info about the artists. 
 
 Users can utilize the search functionality to view whatever photos based of the query.
 
-##### Stackerr at a glance
+##### Stacker at a glance
 ![Stacker Search](https://github.com/Kmcgee92/Stacker/blob/main/client/public/Documentation/Readme-Material/stackerr-search.gif)
 
 ##### State used for Infinity Browse implementation
@@ -76,16 +76,16 @@ useEffect(()=> {
 
 
 ## Application Architecture
-Full stack application Stackerr, the architecture really shines on the front end. The majority of the logic occurs within front end's [Redux](https://redux.js.org/) store and its interactions with the backend allow for a data-rich browse-page. Stackerr uses the [Material UI framework](https://material-ui.com/) for styling components. 
+Full stack application Stacker, the architecture really shines on the front end. The majority of the logic occurs within front end's [Redux](https://redux.js.org/) store and its interactions with the backend allow for a data-rich browse-page. Stackerr uses the [Material UI framework](https://material-ui.com/) for styling components. 
 
 The backend serves the frontend, responds to frontend requests, acts as an intermediary to serve Unsplash data to the frontend. Postgres was leverage to allow for the addition of user specific albums.
 
-![Stackerr architecture](https://github.com/Kmcgee92/Stacker/blob/main/client/public/Documentation/Readme-Material/architecture.png)
+![Stacker architecture](https://github.com/Kmcgee92/Stacker/blob/main/client/public/Documentation/Readme-Material/architecture.png)
 
 
 ## Frontend Overview
 #### React
-Stackerr is at its core a react application. Utilizing a reuseable photo component and redux to sync up unsplash data-rich api to heavily populate to photo search.
+Stacker is at its core a react application. Utilizing a reuseable photo component and redux to sync up unsplash data-rich api to heavily populate to photo search.
 
 #### Redux
 [Redux](https://redux.js.org/) and the [react-redux](https://react-redux.js.org/) library were used to manage application state and make fetch requests to the server for data. Do to the globalization of state. User authentication was managed with Redux as well.
@@ -96,7 +96,7 @@ Redux also allows for ease of scaleability if new features are to be implemented
  
 
 ## Backend Overview
-Stackerr uses an Express server with Postgres as the database. Compared to the frontend, the backend of Stackerr is fairly simple, allowing the front to communicate requests allowing for user input for query as well as dynamically increasing page requests through page scroll refs.
+Stacker uses an Express server with Postgres as the database. Compared to the frontend, the backend of Stackerr is fairly simple, allowing the front to communicate requests allowing for user input for query as well as dynamically increasing page requests through page scroll refs.
 ### Backend Technologies Used
 #### ExpressJS
 [Express](https://expressjs.com/) worked great for implementation server side. This light-framework allowed for ease of route creation as well as session auth in a simple and concise way. The server is just a couple of routes and a connection to the postgres database as well as the unsplash database with a few utilities and middlewares to facilitate this. 
