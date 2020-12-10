@@ -15,7 +15,7 @@ Stackerr is a fullstack app that lets the user explore photos and see info about
 Users can utilize the search functionality to view whatever photos based of the query.
 
 ##### Stackerr at a glance
-![Stacker Search](https://github.com/Kmcgee92/Stacker/blob/master/Stacker/client/public/Documentation/Readme-Material/stackerr-search.gif)
+![Stacker Search](https://github.com/Kmcgee92/Stacker/blob/main/client/public/Documentation/Readme-Material/stackerr-search.gif)
 
 ##### State used for Infinity Browse implementation
 ```jsx
@@ -80,7 +80,7 @@ Full stack application Stackerr, the architecture really shines on the front end
 
 The backend serves the frontend, responds to frontend requests, acts as an intermediary to serve Unsplash data to the frontend. Postgres was leverage to allow for the addition of user specific albums.
 
-![Stackerr architecture](https://github.com/Kmcgee92/Stacker/blob/master/Stacker/client/public/Documentation/Readme-Material/architecture.png)
+![Stackerr architecture](https://github.com/Kmcgee92/Stacker/blob/main/client/public/Documentation/Readme-Material/architecture.png)
 
 
 ## Frontend Overview
